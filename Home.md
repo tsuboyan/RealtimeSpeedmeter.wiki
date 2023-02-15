@@ -12,6 +12,8 @@ Welcome to the RealtimeSpeedmeter wiki!
 ### 基本コンセプト
 - aが大きければv_aを優先表示して、aが小さければv_gpsを優先表示する
 - aが閾値を超えていればv_aを即時優先表示、aが閾値より小さく、v_gpsが利用可能であればv_gpsを使う
+- v_aよりv_gpsの方が値が大きければ
+
 
 ### 基本ロジックv1
 - 1. 加速度と傾きを取得
@@ -31,3 +33,6 @@ Welcome to the RealtimeSpeedmeter wiki!
 - 0km
 
 
+
+## そのほかの考慮事項
+- GPS信号が急に入らなくなった時は
