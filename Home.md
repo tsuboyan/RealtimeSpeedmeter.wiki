@@ -25,5 +25,5 @@ Welcome to the RealtimeSpeedmeter wiki!
 - いずれの状態でも、v_accのみを使って計測する
 
 ## コード
-速度計算ロジック周辺のコードは、[SpeedmeterUsecase.swift](https://github.com/tsuboyan/RealtimeSpeedmeter/blob/main/RealtimeSpeedmeter/Features/Speedmeter/Models/Usecase/SpeedmeterUsecase.swift)
-に記載しています。
+具体的な速度計算ロジックは、[SpeedmeterUsecase.swift](https://github.com/tsuboyan/RealtimeSpeedmeter/blob/main/RealtimeSpeedmeter/Features/Speedmeter/Models/Usecase/SpeedmeterUsecase.swift)
+あたりに記載
